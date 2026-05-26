@@ -9,7 +9,7 @@ Given a phylogenetic tree, a candidate species pool, and a target subset size, P
 ```r
 # Install from source
 install.packages("remotes")
-remotes::install_github("lavender01100/PhyloSubset")
+remotes::install_github("HuangR-etc/PhyloSubset")
 ```
 
 ## Quick Start
@@ -115,7 +115,7 @@ R/
 ```r
 # 从源码安装
 install.packages("remotes")
-remotes::install_github("lavender01100/PhyloSubset")
+remotes::install_github("HuangR-etc/PhyloSubset")
 ```
 
 ## 快速开始
